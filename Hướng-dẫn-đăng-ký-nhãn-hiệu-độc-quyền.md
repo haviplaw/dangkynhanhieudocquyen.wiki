@@ -58,4 +58,4 @@ Phí đăng ký nhãn hiệu được tính theo số nhóm hàng hóa/dịch v�
 Ngoài ra, nếu đơn xin hưởng quyền ưu tiên thì người nộp đơn sẽ phải nộp lệ phí yêu cầu hưởng quyền ưu tiên.
 Như vậy, chi phí cho việc nộp một đơn đăng ký nhãn hiệu sẽ khác nhau. Nếu một đơn nhãn hiệu chỉ đăng ký một nhóm sản phẩm/dịch vụ có không quá 6 sản phẩm/dịch vụ thì chi phí sẽ ở mức thấp nhất.
 
-Xem thêm tại đây: [Đăng ký nhãn hiệu sản phẩm](https://www.linkedin.com/pulse/huong-dan-dang-ky-nhan-hieu-hang-hoa-max-c%C3%B4ng/)
+Xem thêm tại đây: [Đăng ký nhãn hiệu hàng hóa](https://www.linkedin.com/pulse/huong-dan-dang-ky-nhan-hieu-hang-hoa-max-c%C3%B4ng/)
