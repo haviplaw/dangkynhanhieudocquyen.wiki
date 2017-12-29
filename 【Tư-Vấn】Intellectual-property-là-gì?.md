@@ -1,4 +1,4 @@
-**# Intellectual Property Là Gì**
+[**# Intellectual Property Là Gì**](https://github.com/dangkynhanhieu/dangkynhanhieudocquyen/wiki/Intellectual-Property-la-gi/)
 Sở hữu trí tuệ (tiếng Anh: Intellectual property) , hay có khi còn gọi là [tài sản trí tuệ](https://plato.stanford.edu/entries/intellectual-property/), là những [sản phẩm](https://www.gov.uk/government/organisations/intellectual-property-office) sáng tạo của bộ óc con người. Ðó có thể là tác phẩm văn học, âm nhạc, phần mềm máy tính, phát minh, sáng chế, giải pháp hữu ích, kiểu dáng công nghiệp, v.v...Quyền sở hữu trí tuệ là các quyền đối với những sản phẩm sáng tạo nói trên. Trong số các quyền này có 2 quyền thường được nhắc đến là quyền tài sản và quyền nhân thân.
 
 ![](https://media.licdn.com/mpr/mpr/AAMABADGAAgAAQAAAAAAAA2_AAAAJGUyOWM3NDExLTRhYmUtNGQ4Yy05NDZiLTFiZGEwM2JkMmMzMQ.jpg)
@@ -112,3 +112,7 @@ Bằng độc quyền Thiết kế bố trí mạch tích hợp bán dẫn có h
 Theo quy định của pháp luật về chống cạnh tranh không lành mạnh của Việt Nam thì hành vi cạnh tranh không lành mạnh bao gồm: (i) Sử dụng các chỉ dẫn thương mại để làm sai lệch nhận thức và thông tin về chủ thể kinh doanh, cơ sở kinh doanh, hoạt động kinh doanh, hàng hoá, dịch vụ; (ii) Chiếm đoạt, sử dụng thành quả đầu tư của người khác mà không được người đó cho phép.
 
 Tóm lại, pháp luật về chống cạnh tranh không lành mạnh quy định cơ sở pháp lý để thực hiện việc chống lại các hành vi vi phạm nhãn hiệu chưa đăng ký bảo hộ, các trang trí, bao gói sản phẩm, và thông tin bí mật. Quy định về chống cạnh tranh không lành mạnh cũng có thể áp dụng nếu một bên sử dụng một nhãn hiệu trùng hoặc tương tự với nhãn hiệu hàng hóa của người khác đã đăng ký cho các sản phẩm/dịch vụ khác với sản phẩm/dịch vụ của nhãn hiệu hàng hóa đã đăng ký và việc sử dụng đó có khả năng gây nhầm lẫn.
+https://www.linkedin.com/pulse/intellectual-property-la-gi-dangky-nhanhieu/
+https://www.facebook.com/dangkynhanhieutaihanoi/photos/a.369921253472830.1073741829.366255603839395/369921156806173/?type=3
+https://medium.com/@dangkynhanhieu/intellectual-property-la-gi-ec2e247aefb8
+https://www.facebook.com/events/172649096675239/
