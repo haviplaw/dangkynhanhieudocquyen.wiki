@@ -57,7 +57,7 @@ Người muốn được hưởng quyền đối với nhãn hiệu hàng hoá p
 
 Giấy chứng nhận đăng ký nhãn hiệu hàng hoá có hiệu lực từ ngày cấp đến hết 10 năm tính từ ngày nộp đơn hợp lệ và có thể được gia hạn liên tiếp nhiều lần, mỗi lần 10 năm. Thời hạn bảo hộ quyền đối với nhãn hiệu hàng hoá phát sinh trên cơ sở đăng ký quốc tế theo Thoả ước madrid được Nhà nước bảo hộ từ ngày đăng ký quốc tế được công bố trên Công báo nhãn hiệu hàng hoá quốc tế của Tổ chức sở hữu trí tuệ thế giới đến hết thời hạn hiệu lực đăng ký quốc tế theo Thoả ước Madrid. Quyền sở hữu công nghiệp đối với nhãn hiệu nổi tiếng được bảo hộ vô thời hạn tính từ ngày nhãn hiệu được công nhận là nổi tiếng ghi trong Quyết định công nhận nhãn hiệu nổi tiếng.
 
->> [http://nhanhieulogo.com/dang-ky-bao-ho-nhan-hieu-nd,34978](Đăng ký bảo hộ nhãn hiệu)
+>> [Đăng ký bảo hộ nhãn hiệu](http://nhanhieulogo.com/dang-ky-bao-ho-nhan-hieu-nd,34978)
 
 >> [Dịch vụ đăng ký nhãn hiệu](https://www.facebook.com/dangkynhanhieutaihanoi/photos/a.369921253472830.1073741829.366255603839395/369921156806173/?type=3)
 
