@@ -7,6 +7,8 @@ Câu hỏi:
 
 Thế nào là quyền sở hữu trí tuệ (Quyền sở hữu trí tuệ là gì?). Sở hữu trí tuệ bao gồm các đối tượng nào?
 
+>> [Đăng ký bảo hộ nhãn hiệu](http://nhanhieulogo.com/dang-ky-bao-ho-nhan-hieu-nd,34978)
+
 Trả lời:
 
 Trí tuệ là khả năng nhận thức lí tính đạt đến một trình độ nhất định. Quyền sở hữu trí tuệ bao gồm các quyền sở hữu đối với sản phẩm của hoạt động trí tuệ và tinh thần như: tác phẩm văn học, nghệ thuật, tác phẩm khoa học, sáng chế, kiểu dáng công nghiệp, thiết kế bố trí mạch tích hợp bán dẫn, nhãn hiệu, tên thương mại, bí mật kinh doanh, chỉ dẫn địa lý và giống cây trồng.
@@ -56,8 +58,6 @@ Nhãn hiệu tập thể là dấu hiệu dùng để phân biệt sản phẩm 
 Người muốn được hưởng quyền đối với nhãn hiệu hàng hoá phải làm đơn xin cấp Giấy chứng nhận đăng ký nhãn hiệu hàng hoá và nộp cho Cục Sở hữu trí tuệ. Đơn phải tuân theo những hình thức được quy định chặt chẽ bởi pháp luật về nhãn hiệu hàng hoá Đơn sẽ được xét nghiệm theo trình tự và thủ tục luật định. Giấy chứng nhận đăng ký nhãn hiệu hàng hoá được cấp nếu đơn được trình bày theo đúng quy định, nhãn hiệu hàng hoá trong đơn thỏa mãn các tiêu chuẩn bảo hộ, và người nộp đơn đã nộp đủ các khoản lệ phí quy định. Phạm vi, nội dung, thời hạn bảo hộ quyền đối với nhãn hiệu hàng hoá được xác định theo Giấy chứng nhận đăng ký nhãn hiệu hàng hoá được cấp.
 
 Giấy chứng nhận đăng ký nhãn hiệu hàng hoá có hiệu lực từ ngày cấp đến hết 10 năm tính từ ngày nộp đơn hợp lệ và có thể được gia hạn liên tiếp nhiều lần, mỗi lần 10 năm. Thời hạn bảo hộ quyền đối với nhãn hiệu hàng hoá phát sinh trên cơ sở đăng ký quốc tế theo Thoả ước madrid được Nhà nước bảo hộ từ ngày đăng ký quốc tế được công bố trên Công báo nhãn hiệu hàng hoá quốc tế của Tổ chức sở hữu trí tuệ thế giới đến hết thời hạn hiệu lực đăng ký quốc tế theo Thoả ước Madrid. Quyền sở hữu công nghiệp đối với nhãn hiệu nổi tiếng được bảo hộ vô thời hạn tính từ ngày nhãn hiệu được công nhận là nổi tiếng ghi trong Quyết định công nhận nhãn hiệu nổi tiếng.
-
->> [Đăng ký bảo hộ nhãn hiệu](http://nhanhieulogo.com/dang-ky-bao-ho-nhan-hieu-nd,34978)
 
 >> [Dịch vụ đăng ký nhãn hiệu](https://www.facebook.com/dangkynhanhieutaihanoi/photos/a.369921253472830.1073741829.366255603839395/369921156806173/?type=3)
 
