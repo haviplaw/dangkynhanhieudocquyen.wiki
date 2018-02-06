@@ -30,3 +30,4 @@ Cơ quan quản lý nhà nước về xây dựng gồm Bộ Xây dựng, Ủy b
 * Cơ quan kiểm sát.
 
 Tóm lại, cơ quan hành chính nhà nước là một loại cơ quan trong bộ máy nhà nước được thành lập theo hiến pháp và pháp luật, để thực hiện quyền lực nhà nước, có chức năng quản lý hành chính nhà nước trên tất cả các lĩnh vực của đời sống xã hội.
+https://www.facebook.com/events/153235532139883/
