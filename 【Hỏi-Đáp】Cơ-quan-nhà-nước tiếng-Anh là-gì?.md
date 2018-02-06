@@ -1,4 +1,4 @@
-# **【Hỏi Đáp】Cơ quan nhà nước tiếng Anh là gì?**
+# **[【Hỏi Đáp】Cơ quan nhà nước tiếng Anh là gì?](https://github.com/dangkynhanhieu/dangkynhanhieudocquyen/wiki/%E3%80%90H%E1%BB%8Fi-%C4%90%C3%A1p%E3%80%91C%C6%A1-quan-nh%C3%A0-n%C6%B0%E1%BB%9Bc%C2%A0ti%E1%BA%BFng-Anh%C2%A0l%C3%A0-g%C3%AC%3F/_edit)**
 
 **Cơ quan Nhà nước (tiếng Anh: Government Agency)** là bộ phận cấu thành của bộ máy Nhà nước, là tổ chức (cá nhân) mang quyền lực Nhà nước được thành lập và có thẩm quyền theo quy định của Pháp luật nhằm thực hiện nhiệm vụ và chức năng của Nhà nước.
 
