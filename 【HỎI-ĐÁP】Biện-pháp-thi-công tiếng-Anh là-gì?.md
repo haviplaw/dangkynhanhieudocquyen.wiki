@@ -22,3 +22,5 @@ Nếu biện pháp của bạn lập là tiên tiến , mang lại hiệu quả 
 Ngược lại , bạn cứ lập BPTC theo phương án đã được chủ đầu tư dự kiến và khi ra thi công nếu bạn sử dụng BPTC khác thì bạn lại phải bảo vệ và cần được CĐT và TVGS thông qua, đằng nào thì cũng vậy.
 
 Việc lập biện pháp thi công là một việc làm đòi hỏi kiến thức cũng như kinh nghiệm rất nhiều. Và dưới đây mình xin chia sẽ các bạn một File biện pháp thi công công đường mà mình sưu tầm được. Hy vọng các bạn làm cầu đường sau khi xem xong có thể lên cho mình những ý tưởng về biện pháp thi công cầu đường tiếp theo.
+
+[https://www.linkedin.com/pulse/cum-cong-nghieptieng-anhla-gi-dangky-nhanhieu/?published=t](https://www.linkedin.com/pulse/cum-cong-nghieptieng-anhla-gi-dangky-nhanhieu/?published=t)
