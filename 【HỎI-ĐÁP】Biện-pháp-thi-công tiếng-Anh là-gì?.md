@@ -1,4 +1,4 @@
-# **【HỎI ĐÁP】Biện pháp thi công tiếng Anh là gì?**
+# **[【HỎI ĐÁP】Biện pháp thi công tiếng Anh là gì](https://github.com/dangkynhanhieu/dangkynhanhieudocquyen/wiki/%E3%80%90H%E1%BB%8EI-%C4%90%C3%81P%E3%80%91Bi%E1%BB%87n-ph%C3%A1p-thi-c%C3%B4ng%C2%A0ti%E1%BA%BFng-Anh%C2%A0l%C3%A0-g%C3%AC%3F)?**
 
 **Biện pháp thi công (tiếng Anh: Manner of Execution)** là trình tự và cách thi công 1 công [trình](https://www.uspto.gov/trademark) từ A - kết thúc, và BPTC phải đề ra được: hiệu quả về thời gian, [hiệu](https://www.trademark.iastate.edu/basics) quả về phòng chống (như: phòng cháy...) làm sao để hoàn thành công sớm nhất, an toàn nhất. Vì lý do vậy mà có thể nói, không có gì phải là "bí mật" trong vấn đề BPTC được,
 
