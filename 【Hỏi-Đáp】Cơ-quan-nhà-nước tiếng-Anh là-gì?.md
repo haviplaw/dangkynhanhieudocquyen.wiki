@@ -1,6 +1,6 @@
 # **[【Hỏi Đáp】Cơ quan nhà nước tiếng Anh là gì?](https://github.com/dangkynhanhieu/dangkynhanhieudocquyen/wiki/%E3%80%90H%E1%BB%8Fi-%C4%90%C3%A1p%E3%80%91C%C6%A1-quan-nh%C3%A0-n%C6%B0%E1%BB%9Bc%C2%A0ti%E1%BA%BFng-Anh%C2%A0l%C3%A0-g%C3%AC%3F)**
 
-**Cơ quan Nhà nước (tiếng Anh: Government Agency)** là bộ phận cấu thành của bộ máy Nhà nước, là tổ chức (cá nhân) mang quyền lực Nhà nước được thành lập và có thẩm quyền theo quy định của Pháp luật nhằm thực hiện nhiệm vụ và chức năng của Nhà nước.
+**Cơ quan Nhà nước (tiếng Anh: Government Agency)** là bộ phận cấu thành của bộ máy Nhà nước, là tổ chức (cá nhân) mang quyền lực Nhà nước được thành lập và có thẩm quyền theo quy định [của](https://www.trademark.iastate.edu/basics) Pháp luật nhằm thực hiện nhiệm vụ và chức năng của Nhà nước.
 
 **Xem thêm: [Cá Nhân Có Được Quyền Đăng Ký Nhãn Hiệu Không](http://nhanhieulogo.com/ca-nhan-co-quyen-dang-ky-nhan-hieu-khong-nd,35453)**
 
@@ -8,7 +8,7 @@
 
 **Căn cứ pháp lý: Điều 3 Luật Xây dựng 2014**
 
-Cơ quan quản lý nhà nước về xây dựng gồm Bộ Xây dựng, Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương (sau đây gọi chung là Ủy ban nhân dân cấp tỉnh) và Ủy ban nhân dân huyện, quận, thị xã, thành phố thuộc tỉnh (sau đây gọi chung là Ủy ban nhân dân cấp huyện).
+Cơ quan quản lý nhà nước về xây dựng gồm Bộ Xây dựng, Ủy ban [nhân](https://www.uspto.gov/trademark) dân tỉnh, thành phố trực thuộc trung ương (sau đây gọi chung là Ủy ban nhân dân cấp tỉnh) và Ủy ban nhân dân huyện, quận, thị xã, thành phố thuộc tỉnh (sau đây gọi chung là Ủy ban nhân dân cấp huyện).
 
 ## **Cơ quan Nhà nước có những đặc điểm sau:**
 
