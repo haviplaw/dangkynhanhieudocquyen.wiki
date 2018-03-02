@@ -20,7 +20,7 @@ Chủ đơn có thể cung cấp mẫu nhãn hiệu dưới dạng file mềm g�
 
 ………………………..
 
-**Chắc bạn sẽ quan tâm: [Đăng ký nhãn hiệu mỹ phẩm](http://nhanhieulogo.com/tu-vandang-ky-nhan-hieu-my-pham-nd,38832)**
+### **Chắc bạn sẽ quan tâm: [Đăng ký nhãn hiệu mỹ phẩm](http://nhanhieulogo.com/dang-ky-nhan-hieu-my-pham-nd,38832)**
 
 ………………………..
 
