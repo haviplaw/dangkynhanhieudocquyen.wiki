@@ -41,7 +41,7 @@ Thời gian này đôi lúc dài hơn quy định do mức độ phức tạp c�
 
 Các công ty dịch vụ về sở hữu trí tuệ như chúng tôi với kinh nghiệm nghề nghiệp sẽ giúp quá trình thẩm định nhãn hiệu được diễn ra trôi chảy nhất có thể, trên cơ sở thực hiện nhanh nhất và hiệu quả nhất các công việc do Cục Sở hữu trí tuệ và Quý Khách hàng yêu cầu, từ soạn hồ sơ, nộp Đơn đăng ký nhãn hiệu bản quyền và trả lời các công văn, thông báo của Cục Sở hữu trí tuệ.
 
-_Nếu quý khách hàng có bất kỳ câu hỏi gì về đăng ký nhãn hiệu bản quyền, xin vui lòng gọi đến văn phòng của HAIHAN-IP theo **số 024-3202.8111 / 024-3202.8222** hoặc gọi số hotline** 0983 788 469** hoặc gửi email đến địa chỉ: hh@haihan.vn, chúng tôi rất vui lòng hỗ trợ quý khách hàng._
+_Nếu quý khách hàng có bất kỳ câu hỏi gì về đăng ký nhãn hiệu bản quyền, xin vui lòng gọi đến văn phòng của HAIHAN-IP theo **số 024-3202.8111 / 024-3202.8222** hoặc gọi số hotline **0983 788 469** hoặc gửi email đến địa chỉ: hh@haihan.vn, chúng tôi rất vui lòng hỗ trợ quý khách hàng._
 
 **Link bài viết:** https://github.com/dangkynhanhieu/dangkynhanhieudocquyen/wiki/%E3%80%90T%C6%B0-V%E1%BA%A5n%E3%80%91%C4%90%C4%83ng-k%C3%BD-nh%C3%A3n-hi%E1%BB%87u-b%E1%BA%A3n-quy%E1%BB%81n
 
