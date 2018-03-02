@@ -2,7 +2,7 @@ Không ít người lầm việc đăng ký nhãn hiệu, đăng ký bản quy�
 
 # **Đăng Ký Nhãn Hiệu Bản Quyền**
 
-**## LÀM RÕ KHÁI NIỆM NHÃN HIỆU; BẢN QUYỀN NHÃN HIỆU **
+## **LÀM RÕ KHÁI NIỆM NHÃN HIỆU; BẢN QUYỀN NHÃN HIỆU**
 
 Thực chất, trong Luật sở hữu trí tuệ Việt Nam cũng như trong các giấy tờ, văn bằng chính thức, chỉ có khái niệm "nhãn hiệu" được sử dụng, tùy theo việc nó gắn kèm với sản phẩm hay dịch vụ mà được gọi chi tiết hơn là Nhãn hiệu hàng hóa hay Nhãn hiệu dịch vụ. Ví dụ, OMO là nhãn hiệu hàng hóa vì được gắn lên sản phẩm bột giặt; HSBC là nhãn hiệu dịch vụ vì gắn với dịch vụ ngân hàng.
 
@@ -16,14 +16,14 @@ Chắc bạn sẽ quan tâm: **[Đăng Ký Nhãn Hiệu Liên Kết](http://nhan
 
 ………………………..
 
-**## VẬY THỦ TỤC ĐĂNG KÝ NHÃN HIỆU, BẢN QUYỀN NHÃN HIỆU NHƯ THẾ NÀO?**
+## **VẬY THỦ TỤC ĐĂNG KÝ NHÃN HIỆU, BẢN QUYỀN NHÃN HIỆU NHƯ THẾ NÀO?**
 **Câu hỏi này bao gồm các câu hỏi nhỏ như sau:**
 
-**### ## Đăng ký nhãn hiệu, bản quyền nhãn hiệu ở đâu?**
+### **Đăng ký nhãn hiệu, bản quyền nhãn hiệu ở đâu?**
 
 Trước hết chúng tôi xin nói về cơ quan thực hiện thủ tục. Việc đăng ký độc quyền, nhãn hiệu, bản quyền nhãn hiệu sẽ được thực hiện tại Cục Sở hữu trí tuệ Việt Nam có trụ sở tại Hà Nội. 
 
-**### Đăng ký nhãn hiệu, bản quyền nhãn hiệu cần các tài liệu gì?**
+### **Đăng ký nhãn hiệu, bản quyền nhãn hiệu cần các tài liệu gì?**
 
 Tài liệu cơ bản mà Quý Khách hàng cần chuẩn bị là file mẫu nhãn hiệu, (đuôi .JPEG, .PNG hoặc các định dạng hình ảnh khác để đọc được trên máy tính). Nhãn hiệu có thể có màu sắc đa dạng hoặc đơn thuần trắng đen.
 
@@ -33,7 +33,7 @@ Việc làm rõ thông tin về sản phẩm/dịch vụ vừa làm rõ được
 
 Trong trường hợp Quý Khách hàng yêu cầu một công ty luật hoặc công ty sở hữu trí tuệ (Như chúng tôi, 1 công ty có chức năng đại diện sở hữu trí tuệ) tiến hành đại diện cho mình thực hiện việc đăng ký này thì sẽ cần thêm Giấy ủy quyền đại diện. Giấy ủy quyền này sẽ giúp Quý Khách hàng ủy quyền cho một công ty dịch vụ được thay mặt Quý Khách hàng thực hiện việc bảo hộ độc quyền nhãn hiệu tại Cục Sở hữu trí tuệ cùng tất cả các công việc liên quan khác.
 
-## Thời gian đăng ký độc quyền nhãn hiệu là bao lâu?
+### **Thời gian đăng ký độc quyền nhãn hiệu là bao lâu?**
 
 Theo Quy định của Luật sở hữu trí tuệ Việt Nam, thời gian thẩm định nhãn hiệu là 12 tháng kể từ ngày nộp đơn. Trong thời gian này, Cục Sở hữu trí tuệ sẽ thực hiện lần lượt các công việc bao gồm Thẩm định hình thức đơn đăng ký nhãn hiệu, Công bố đơn đăng ký nhãn hiệu, Thẩm định nội dung đơn đăng ký nhãn hiệu và cấp văn bằng bảo hộ nhãn hiệu.
 
