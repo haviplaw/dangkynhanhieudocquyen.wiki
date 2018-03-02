@@ -86,8 +86,7 @@ Qua thông tin của người nộp đơn, chúng tôi sẽ tư vấn cụ thể
 
 ………………………..
 
-**Chắc bạn sẽ quan tâm: [Đăng Ký Nhãn Hiệu Tại Cục Sở Hữu Trí Tuệ](http://nhanhieulogo.com/dang-ky-nhan-hieu-tai-cuc-so-huu-tri-tue-nd,35075)**
-
+**Chắc bạn sẽ quan tâm: [Tờ Khai Đăng Ký Nhãn Hiệu](http://nhanhieulogo.com/to-khai-dang-ky-nhan-hieu-nd,2571)**
 ………………………..
 
 HAIHAN-IP là đại diện của cục sở hữu trí tuệ, với nhiều năm kinh nghiệm trong việc đăng ký nhãn hiệu tại nước đăng ký, doanh nghiệp ủy quyền cho HAIHAN-IP, HAIHAN-IP sẽ thay doanh nghiệp thực hiện các công việc sau:
