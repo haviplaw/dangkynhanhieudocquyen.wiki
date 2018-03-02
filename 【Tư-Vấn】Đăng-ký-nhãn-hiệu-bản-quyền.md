@@ -42,3 +42,5 @@ Thời gian này đôi lúc dài hơn quy định do mức độ phức tạp c�
 Các công ty dịch vụ về sở hữu trí tuệ như chúng tôi với kinh nghiệm nghề nghiệp sẽ giúp quá trình thẩm định nhãn hiệu được diễn ra trôi chảy nhất có thể, trên cơ sở thực hiện nhanh nhất và hiệu quả nhất các công việc do Cục Sở hữu trí tuệ và Quý Khách hàng yêu cầu, từ soạn hồ sơ, nộp Đơn đăng ký nhãn hiệu bản quyền và trả lời các công văn, thông báo của Cục Sở hữu trí tuệ.
 
 # **Xem thêm bài viết đầy đủ: [Đăng Ký Nhãn Hiệu Bản Quyền](http://nhanhieulogo.com/dang-ky-nhan-hieu-ban-quyen-nd,35141)**
+
+**Xem tiếp: [Hướng dẫn đăng ký nhãn hiệu hàng hóa độc quyền](https://medium.com/@jennymax.dt6k13/huong-dan-dang-ky-nhan-hieu-hang-hoa-doc-quyen-e03d71e73357)**
