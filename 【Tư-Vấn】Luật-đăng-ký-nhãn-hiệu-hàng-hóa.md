@@ -1,4 +1,4 @@
-# **Luật Đăng Ký Nhãn Hiệu Hàng Hóa**
+# **[Luật Đăng Ký Nhãn Hiệu Hàng Hóa](https://github.com/dangkynhanhieu/dangkynhanhieudocquyen/wiki/%E3%80%90T%C6%B0-V%E1%BA%A5n%E3%80%91Lu%E1%BA%ADt-%C4%91%C4%83ng-k%C3%BD-nh%C3%A3n-hi%E1%BB%87u-h%C3%A0ng-h%C3%B3a)**
 
 Nhãn hiệu hàng hóa là chữ có khả năng phát âm, có nghĩa hoặc không có nghĩa, trình bày dưới dạng chữ viết, chữ in hoặc chữ được viết cách điệu.
 
@@ -55,6 +55,6 @@ Nếu quý khách hàng có bất kỳ câu hỏi gì về luật đăng ký nh�
 
 # **Xem thông tin đầy đủ: [Luật Đăng Ký Nhãn Hiệu Hàng Hóa](http://nhanhieulogo.com/luat-dang-ky-nhan-hieu-nd,35455)**
 
-Xem tiếp:
+Xem tiếp: https://github.com/dangkynhanhieu/dangkynhanhieudocquyen/wiki/%E3%80%90T%C6%B0-V%E1%BA%A5n%E3%80%91Lu%E1%BA%ADt-%C4%91%C4%83ng-k%C3%BD-nh%C3%A3n-hi%E1%BB%87u-h%C3%A0ng-h%C3%B3a
 
 Link bài viết:
