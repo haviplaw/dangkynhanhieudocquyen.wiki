@@ -47,4 +47,4 @@ _Nếu quý khách hàng có bất kỳ câu hỏi gì về đăng ký nhãn hi�
 
 # **Xem thêm bài viết đầy đủ: [Đăng Ký Nhãn Hiệu Bản Quyền](http://nhanhieulogo.com/dang-ky-nhan-hieu-ban-quyen-nd,35141)**
 
-**Xem tiếp: [Đăng Ký Nhãn Hiệu Liên Kết](http://nhanhieulogo.com/dang-ky-nhan-hieu-lien-ket-nd,35142)**
+**Xem tiếp: [Đăng Ký Nhãn Hiệu Liên Kết](https://www.facebook.com/dangkynhanhieutaihanoi/posts/397257950739160)**
