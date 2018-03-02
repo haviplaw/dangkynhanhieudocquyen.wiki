@@ -51,6 +51,6 @@ Nếu quý khách hàng có bất kỳ câu hỏi gì về đăng ký nhãn hi�
 
 ## **Xem thông tin đầy đủ: [Đăng ký nhãn hiệu dược phẩm](http://nhanhieulogo.com/dang-ky-nhan-hieu-duoc-pham-nd,38831)**
 
-Xem thêm:
+**Xem thêm: [Đăng ký nhãn hiệu mỹ phẩm](https://www.facebook.com/dangkynhanhieutaihanoi/posts/397315840733371)**
 
 Link Bài Viết: https://github.com/dangkynhanhieu/dangkynhanhieudocquyen/wiki/%E3%80%90T%C6%B0-V%E1%BA%A5n%E3%80%91%C4%90%C4%83ng-k%C3%BD-nh%C3%A3n-hi%E1%BB%87u-d%C6%B0%E1%BB%A3c-ph%E1%BA%A9m
