@@ -164,6 +164,6 @@ Nếu quý khách hàng có bất kỳ câu hỏi gì về đăng ký nhãn hi�
 
 # **Xem thông tin chi tiết: [Dịch vụ đăng ký nhãn hiệu hàng hóa quốc tế độc quyền](http://nhanhieulogo.com/dich-vu-dang-ky-nhan-hieu-nd,34979)**
 
-Link Bài Viết:
+Link Bài Viết: https://github.com/dangkynhanhieu/dangkynhanhieudocquyen/wiki/%E3%80%90T%C6%B0-V%E1%BA%A5n%E3%80%91D%E1%BB%8Bch-v%E1%BB%A5-%C4%91%C4%83ng-k%C3%BD-nh%C3%A3n-hi%E1%BB%87u-h%C3%A0ng-h%C3%B3a-qu%E1%BB%91c-t%E1%BA%BF-%C4%91%E1%BB%99c-quy%E1%BB%81n
 
 ### **Xem thêm: [Đăng Ký Nhãn Hiệu Tại Cục Sở Hữu Trí Tuệ](https://www.facebook.com/dangkynhanhieutaihanoi/posts/397094367422185)**
