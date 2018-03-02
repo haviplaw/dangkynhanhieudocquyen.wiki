@@ -10,7 +10,7 @@ Bạn có thể tải Danh mục hàng hóa/dịch vụ ở đây: [Danh mục �
 
 ………………………..
 
-**Chắc bạn sẽ quan tâm: [Đăng Ký Nhãn Hiệu Tại Cục Sở Hữu Trí Tuệ](http://nhanhieulogo.com/dang-ky-nhan-hieu-tai-cuc-so-huu-tri-tue-nd,35075)**
+**Chắc bạn sẽ quan tâm: [Đăng Ký Nhãn Hiệu Độc Quyền](http://nhanhieulogo.com/dang-ky-nhan-hieu-doc-quyen-nd,34973)**
 
 ………………………..
 
@@ -18,4 +18,4 @@ Nếu quý khách hàng có bất kỳ câu hỏi gì về đăng ký nhãn hi�
 
 Link bài viết: https://github.com/dangkynhanhieu/dangkynhanhieudocquyen/wiki/%E3%80%90T%C6%B0-V%E1%BA%A5n%E3%80%91Danh-m%E1%BB%A5c-%C4%91%C4%83ng-k%C3%BD-nh%C3%A3n-hi%E1%BB%87u-nh%C3%B3m-35
 
-**Xem thêm: [Đăng Ký Nhãn Hiệu Tại Cục Sở Hữu Trí Tuệ](https://www.facebook.com/dangkynhanhieutaihanoi/posts/397094367422185)**
+**### Xem thêm: [Đăng Ký Nhãn Hiệu Độc Quyền](https://www.facebook.com/dangkynhanhieutaihanoi/posts/397518574046431)**
