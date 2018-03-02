@@ -1,6 +1,6 @@
 Không ít người lầm việc đăng ký nhãn hiệu, đăng ký bản quyền nhãn hiệu đều là một hình thức đăng ký và cùng một đối tượng bảo hộ.
 
-**# Đăng Ký Nhãn Hiệu Bản Quyền **
+# **Đăng Ký Nhãn Hiệu Bản Quyền**
 
 **## LÀM RÕ KHÁI NIỆM NHÃN HIỆU; BẢN QUYỀN NHÃN HIỆU **
 
