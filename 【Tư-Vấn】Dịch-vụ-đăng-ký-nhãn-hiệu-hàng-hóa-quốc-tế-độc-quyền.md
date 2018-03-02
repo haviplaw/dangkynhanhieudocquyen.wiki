@@ -87,6 +87,7 @@ Qua thông tin của người nộp đơn, chúng tôi sẽ tư vấn cụ thể
 ………………………..
 
 **Chắc bạn sẽ quan tâm: [Tờ Khai Đăng Ký Nhãn Hiệu](http://nhanhieulogo.com/to-khai-dang-ky-nhan-hieu-nd,2571)**
+
 ………………………..
 
 HAIHAN-IP là đại diện của cục sở hữu trí tuệ, với nhiều năm kinh nghiệm trong việc đăng ký nhãn hiệu tại nước đăng ký, doanh nghiệp ủy quyền cho HAIHAN-IP, HAIHAN-IP sẽ thay doanh nghiệp thực hiện các công việc sau:
@@ -165,4 +166,4 @@ Nếu quý khách hàng có bất kỳ câu hỏi gì về đăng ký nhãn hi�
 
 Link Bài Viết: https://github.com/dangkynhanhieu/dangkynhanhieudocquyen/wiki/%E3%80%90T%C6%B0-V%E1%BA%A5n%E3%80%91D%E1%BB%8Bch-v%E1%BB%A5-%C4%91%C4%83ng-k%C3%BD-nh%C3%A3n-hi%E1%BB%87u-h%C3%A0ng-h%C3%B3a-qu%E1%BB%91c-t%E1%BA%BF-%C4%91%E1%BB%99c-quy%E1%BB%81n
 
-### **Xem thêm: [Đăng Ký Nhãn Hiệu Tại Cục Sở Hữu Trí Tuệ](https://www.facebook.com/dangkynhanhieutaihanoi/posts/397094367422185)**
+### **Xem thêm: [Cách làm tờ khai đăng ký nhãn hiệu hàng hóa](https://www.facebook.com/dangkynhanhieutaihanoi/posts/397537177377904)**
