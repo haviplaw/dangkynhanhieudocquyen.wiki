@@ -55,6 +55,6 @@ Nếu quý khách hàng có bất kỳ câu hỏi gì về luật đăng ký nh�
 
 # **Xem thông tin đầy đủ: [Luật Đăng Ký Nhãn Hiệu Hàng Hóa](http://nhanhieulogo.com/luat-dang-ky-nhan-hieu-nd,35455)**
 
-Xem tiếp: https://github.com/dangkynhanhieu/dangkynhanhieudocquyen/wiki/%E3%80%90T%C6%B0-V%E1%BA%A5n%E3%80%91Lu%E1%BA%ADt-%C4%91%C4%83ng-k%C3%BD-nh%C3%A3n-hi%E1%BB%87u-h%C3%A0ng-h%C3%B3a
+## **Xem tiếp: [Những điều kiện đăng ký nhãn hiệu tại Việt Nam](https://www.facebook.com/dangkynhanhieutaihanoi/posts/397281314070157)**
 
-Link bài viết:
+Link bài viết:  https://github.com/dangkynhanhieu/dangkynhanhieudocquyen/wiki/%E3%80%90T%C6%B0-V%E1%BA%A5n%E3%80%91Lu%E1%BA%ADt-%C4%91%C4%83ng-k%C3%BD-nh%C3%A3n-hi%E1%BB%87u-h%C3%A0ng-h%C3%B3a
