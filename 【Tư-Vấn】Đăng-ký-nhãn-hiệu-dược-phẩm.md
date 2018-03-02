@@ -1,4 +1,4 @@
-# Đăng ký nhãn hiệu dược phẩm
+# **[Đăng ký nhãn hiệu dược phẩm](https://github.com/dangkynhanhieu/dangkynhanhieudocquyen/wiki/%E3%80%90T%C6%B0-V%E1%BA%A5n%E3%80%91%C4%90%C4%83ng-k%C3%BD-nh%C3%A3n-hi%E1%BB%87u-d%C6%B0%E1%BB%A3c-ph%E1%BA%A9m)**
 
 Dược phẩm chính là thuốc liên [quan](https://www.uspto.gov/) đến việc chữa trị, phục hồi giảm triệu chứng các bệnh đối với cơ thể người, thị trường dược phẩm hiện nay rất phức tạp, vì đã [hàng](https://www.trademark.iastate.edu/basics) hóa dược phẩm không đúng chất lượng, hàng giả hoặc không rõ nguồn gốc xuất xứ, điều đó là mối quan tâm lớn nhất đối với mỗi cá nhân. Vì vậy việc đăng ký nhãn hiệu cho dược phẩm rất quan trọng đối với các nhà sản xuất và buôn bán.
 
@@ -49,3 +49,8 @@ Quá trình xử lý đơn của Cục
 
 Nếu quý khách hàng có bất kỳ câu hỏi gì về đăng ký nhãn hiệu dược phẩm, xin vui lòng gọi đến văn phòng của HAIHAN-IP theo số **024-3202.8111 / 024-3202.8222** hoặc gọi số hotline **0983 788 469** hoặc gửi email đến địa chỉ: hh@haihan.vn, chúng tôi rất vui lòng hỗ trợ quý khách hàng.
 
+## **Xem thông tin đầy đủ: [Đăng ký nhãn hiệu dược phẩm](http://nhanhieulogo.com/dang-ky-nhan-hieu-duoc-pham-nd,38831)**
+
+Xem thêm:
+
+Link Bài Viết: https://github.com/dangkynhanhieu/dangkynhanhieudocquyen/wiki/%E3%80%90T%C6%B0-V%E1%BA%A5n%E3%80%91%C4%90%C4%83ng-k%C3%BD-nh%C3%A3n-hi%E1%BB%87u-d%C6%B0%E1%BB%A3c-ph%E1%BA%A9m
