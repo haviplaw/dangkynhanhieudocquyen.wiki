@@ -134,6 +134,8 @@ Khi được sự ủy quyền của doanh nghiệp thực hiện tiến hành �
 
    + Thẩm định và đánh giá khả năng xâm phạm, đồng thời phối hợp với các cơ quan chức năng có thẩm quyền trong việc bảo vệ quyền lợi của khách hàng đối với nhãn hiệu được bảo hộ ở Trung Quốc.
 
+Nếu quý khách hàng có bất kỳ câu hỏi gì về Đăng ký nhãn hiệu tại Trung Quốc, xin vui lòng gọi đến văn phòng của HAIHAN-IP theo số 024–3202.8111 / 024–3202.8222 hoặc gọi số hotline 0983 788 469 hoặc gửi email đến địa chỉ: hh@haihan.vn, chúng tôi rất vui lòng hỗ trợ quý khách hàng.
+
 > **Xem thông tin chi tiết: [Đăng ký nhãn hiệu tại Trung Quốc](http://nhanhieulogo.com/dang-ky-nhan-hieu-tai-trung-quoc-nd,8546)**
 
 Link Bài Viết:
