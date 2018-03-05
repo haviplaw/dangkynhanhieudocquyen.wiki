@@ -138,6 +138,6 @@ Nếu quý khách hàng có bất kỳ câu hỏi gì về Đăng ký nhãn hi�
 
 > **Xem thông tin chi tiết: [Đăng ký nhãn hiệu tại Trung Quốc](http://nhanhieulogo.com/dang-ky-nhan-hieu-tai-trung-quoc-nd,8546)**
 
-Link Bài Viết:
+Link Bài Viết: https://github.com/dangkynhanhieu/dangkynhanhieudocquyen/wiki/%E3%80%90N%C3%AAn-Xem%E3%80%91%C4%90%C4%83ng-k%C3%BD-nh%C3%A3n-hi%E1%BB%87u-t%E1%BA%A1i-Trung-Qu%E1%BB%91c
 
-Xem tiếp: Đăng ký độc quyền nhãn hiệu sản phẩm ở đâu?
+Xem tiếp: [Đăng ký độc quyền nhãn hiệu sản phẩm ở đâu?](https://www.facebook.com/dangkynhanhieutaihanoi/photos/a.369921253472830.1073741829.366255603839395/398819830582972/?type=3)
