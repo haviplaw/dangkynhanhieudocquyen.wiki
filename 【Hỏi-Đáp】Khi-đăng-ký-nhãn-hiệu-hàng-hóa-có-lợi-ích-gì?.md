@@ -1,6 +1,6 @@
 # **Khi Đăng Ký Nhãn Hiệu Hàng Hóa Có Lợi Ích Gì?**
 
-Hàng hóa được xem là món đồ để trao đổi hay buôn bán nhằm mục đích đưa ra nguồn hàng chất lượng nhất đến tay người tiêu dùng mà người sản xuất muốn truyền đạt đến tất cả mọi người thông qua chất lượng cũng như sự sáng tạo mà họ nghĩ ra. Vì vậy việc đảm bảo chất lượng cũng như thương hiệu của nó, người ta đã đăng ký bảo hộ cho nhãn hiệu hàng hóa một cái tên đúng với bản chất và ý nghĩa đi kèm, nhằm đánh giá chất lượng cũng như phân biệt hàng hóa cua mình với hàng hóa của người khác trên thị trường hiện nay.
+Hàng hóa được xem là món đồ để trao đổi hay buôn bán [nhằm](https://www.uspto.gov/trademark) mục đích đưa ra nguồn hàng chất lượng nhất đến tay người tiêu dùng mà người sản xuất muốn truyền đạt đến tất cả mọi người thông qua chất lượng cũng như sự sáng tạo mà họ nghĩ ra. Vì vậy việc đảm bảo chất lượng [cũng](https://www.trademark.iastate.edu/basics) như thương hiệu của nó, người ta đã đăng ký bảo hộ cho nhãn hiệu hàng hóa một cái tên đúng với bản chất và ý nghĩa đi kèm, nhằm đánh giá chất lượng cũng như phân biệt hàng hóa cua mình với hàng hóa của người khác trên thị trường hiện nay.
 
 ## **Lợi ích khi đăng ký nhãn hiệu hàng hóa:**
 
