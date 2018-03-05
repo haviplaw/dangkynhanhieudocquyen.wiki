@@ -32,8 +32,8 @@ Vì vậy, việc đăng ký nhãn hiệu hàng hóa quyền là không bắt bu
 
 Nếu quý khách hàng có bất kỳ câu hỏi gì về đăng ký nhãn hiệu hàng hóa có lợi ích gì?, xin vui lòng gọi đến văn phòng của HAIHAN-IP theo số **024–3202.8111 / 024–3202.8222** hoặc gọi số hotline **0983 788 469** hoặc gửi email đến địa chỉ: hh@haihan.vn, chúng tôi rất vui lòng hỗ trợ quý khách hàng.
 
-**Xem thông tin chi tiết: [Khi Đăng Ký Nhãn Hiệu Hàng Hóa Có Lợi Ích Gì?](http://nhanhieulogo.com/loi-ich-dang-ky-nhan-hieu-hang-hoa-nd,35961)**
+> **Xem thông tin chi tiết: [Khi Đăng Ký Nhãn Hiệu Hàng Hóa Có Lợi Ích Gì?](http://nhanhieulogo.com/loi-ich-dang-ky-nhan-hieu-hang-hoa-nd,35961)**
 
-Link bài viết:
+**Xem thêm:[Việc đăng ký nhãn hiệu sản phẩm có ý nghĩa như thế nào?](http://nhanhieulogo.com/viec-dang-ky-nhan-hieu-san-pham-co-y-nghia-nhu-the-nao-nd,38905)**
 
-Xem thêm: Việc đăng ký nhãn hiệu sản phẩm có ý nghĩa như thế nào?
+ Link Bài Viết: https://github.com/dangkynhanhieu/dangkynhanhieudocquyen/wiki/%E3%80%90H%E1%BB%8Fi-%C4%90%C3%A1p%E3%80%91Khi-%C4%91%C4%83ng-k%C3%BD-nh%C3%A3n-hi%E1%BB%87u-h%C3%A0ng-h%C3%B3a-c%C3%B3-l%E1%BB%A3i-%C3%ADch-g%C3%AC%3F
