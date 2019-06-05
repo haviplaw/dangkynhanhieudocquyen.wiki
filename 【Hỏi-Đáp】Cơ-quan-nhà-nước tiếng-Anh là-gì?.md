@@ -2,8 +2,6 @@
 
 **Cơ quan Nhà nước (tiếng Anh: Government Agency)** là bộ phận cấu thành của bộ máy Nhà nước, là tổ chức (cá nhân) mang quyền lực Nhà nước được thành lập và có thẩm quyền theo quy định [của](https://www.trademark.iastate.edu/basics) Pháp luật nhằm thực hiện nhiệm vụ và chức năng của Nhà nước.
 
-**Xem thêm: [Cá Nhân Có Được Quyền Đăng Ký Nhãn Hiệu Không](http://nhanhieulogo.com/ca-nhan-co-quyen-dang-ky-nhan-hieu-khong-nd,35453)**
-
 ## **Cơ quan quản lý nhà nước về xây dựng bao gồm những ai?**
 
 **Căn cứ pháp lý: Điều 3 Luật Xây dựng 2014**
@@ -30,4 +28,3 @@ Cơ quan quản lý nhà nước về xây dựng gồm Bộ Xây dựng, Ủy b
 * Cơ quan kiểm sát.
 
 Tóm lại, cơ quan hành chính nhà nước là một loại cơ quan trong bộ máy nhà nước được thành lập theo hiến pháp và pháp luật, để thực hiện quyền lực nhà nước, có chức năng quản lý hành chính nhà nước trên tất cả các lĩnh vực của đời sống xã hội.
-https://www.facebook.com/events/153235532139883/
