@@ -2,6 +2,8 @@
 
 **Cơ quan Nhà nước (tiếng Anh: Government Agency)** là bộ phận cấu thành của bộ máy Nhà nước, là tổ chức (cá nhân) mang quyền lực Nhà nước được thành lập và có thẩm quyền theo quy định [của](https://www.trademark.iastate.edu/basics) Pháp luật nhằm thực hiện nhiệm vụ và chức năng của Nhà nước.
 
+[đăng ký nhãn hiệu](https://havip.com.vn/thu-tuc-dang-ky-nhan-hieu/)
+
 ## **Cơ quan quản lý nhà nước về xây dựng bao gồm những ai?**
 
 **Căn cứ pháp lý: Điều 3 Luật Xây dựng 2014**
