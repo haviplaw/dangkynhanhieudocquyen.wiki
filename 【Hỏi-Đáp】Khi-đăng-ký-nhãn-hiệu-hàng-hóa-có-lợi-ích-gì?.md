@@ -8,7 +8,7 @@ Việc đăng ký nhãn hiệu hàng hóa sẽ mang lại cho chủ sở hữu n
 
 ………………………..
 
-**Chắc bạn sẽ quan tâm: [Việc đăng ký nhãn hiệu sản phẩm có ý nghĩa như thế nào?](http://nhanhieulogo.com/viec-dang-ky-nhan-hieu-san-pham-co-y-nghia-nhu-the-nao-nd,38905)**
+**Chắc bạn sẽ quan tâm: [đăng ký kiểu dáng công nghiệp là gì](https://havip.com.vn/thu-tuc-dang-ky-kieu-dang-cong-nghiep)**
 
 ………………………..
 
