@@ -7,7 +7,7 @@ Câu hỏi:
 
 Thế nào là quyền sở hữu trí tuệ (Quyền sở hữu trí tuệ là gì?). Sở hữu trí tuệ bao gồm các đối tượng nào?
 
->> [Đăng ký bảo hộ nhãn hiệu](http://nhanhieulogo.com/dang-ky-bao-ho-nhan-hieu-nd,34978)
+>> [Cách đăng ký nhãn hiệu](https://havip.com.vn/thu-tuc-dang-ky-nhan-hieu/)
 
 Trả lời:
 
@@ -59,7 +59,7 @@ Người muốn được hưởng quyền đối với nhãn hiệu hàng hoá p
 
 Giấy chứng nhận đăng ký nhãn hiệu hàng hoá có hiệu lực từ ngày cấp đến hết 10 năm tính từ ngày nộp đơn hợp lệ và có thể được gia hạn liên tiếp nhiều lần, mỗi lần 10 năm. Thời hạn bảo hộ quyền đối với nhãn hiệu hàng hoá phát sinh trên cơ sở đăng ký quốc tế theo Thoả ước madrid được Nhà nước bảo hộ từ ngày đăng ký quốc tế được công bố trên Công báo nhãn hiệu hàng hoá quốc tế của Tổ chức sở hữu trí tuệ thế giới đến hết thời hạn hiệu lực đăng ký quốc tế theo Thoả ước Madrid. Quyền sở hữu công nghiệp đối với nhãn hiệu nổi tiếng được bảo hộ vô thời hạn tính từ ngày nhãn hiệu được công nhận là nổi tiếng ghi trong Quyết định công nhận nhãn hiệu nổi tiếng.
 
->> [Dịch vụ đăng ký nhãn hiệu](https://www.facebook.com/dangkynhanhieutaihanoi/photos/a.369921253472830.1073741829.366255603839395/369921156806173/?type=3)
+>> [Dịch vụ đăng ký nhãn hiệu hàng hóa](https://havip.com.vn/thu-tuc-dang-ky-nhan-hieu/)
 
 **Chỉ dẫn địa lý, tên gọi xuất xứ hàng hóa**
 
@@ -116,8 +116,3 @@ Bằng độc quyền Thiết kế bố trí mạch tích hợp bán dẫn có h
 Theo quy định của pháp luật về chống cạnh tranh không lành mạnh của Việt Nam thì hành vi cạnh tranh không lành mạnh bao gồm: (i) Sử dụng các chỉ dẫn thương mại để làm sai lệch nhận thức và thông tin về chủ thể kinh doanh, cơ sở kinh doanh, hoạt động kinh doanh, hàng hoá, dịch vụ; (ii) Chiếm đoạt, sử dụng thành quả đầu tư của người khác mà không được người đó cho phép.
 
 Tóm lại, pháp luật về chống cạnh tranh không lành mạnh quy định cơ sở pháp lý để thực hiện việc chống lại các hành vi vi phạm nhãn hiệu chưa đăng ký bảo hộ, các trang trí, bao gói sản phẩm, và thông tin bí mật. Quy định về chống cạnh tranh không lành mạnh cũng có thể áp dụng nếu một bên sử dụng một nhãn hiệu trùng hoặc tương tự với nhãn hiệu hàng hóa của người khác đã đăng ký cho các sản phẩm/dịch vụ khác với sản phẩm/dịch vụ của nhãn hiệu hàng hóa đã đăng ký và việc sử dụng đó có khả năng gây nhầm lẫn.
-
-https://www.linkedin.com/pulse/intellectual-property-la-gi-dangky-nhanhieu/
-https://www.facebook.com/dangkynhanhieutaihanoi/photos/a.369921253472830.1073741829.366255603839395/369921156806173/?type=3
-https://medium.com/@dangkynhanhieu/intellectual-property-la-gi-ec2e247aefb8
-https://www.facebook.com/events/172649096675239/
