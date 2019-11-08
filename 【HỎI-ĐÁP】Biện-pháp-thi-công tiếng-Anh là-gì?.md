@@ -2,6 +2,7 @@
 
 **Biện pháp thi công (tiếng Anh: Manner of Execution)** là trình tự và cách thi công 1 công [trình](https://www.uspto.gov/trademark) từ A - kết thúc, và BPTC phải đề ra được: hiệu quả về thời gian, [hiệu](https://www.trademark.iastate.edu/basics) quả về phòng chống (như: phòng cháy...) làm sao để hoàn thành công sớm nhất, an toàn nhất. Vì lý do vậy mà có thể nói, không có gì phải là "bí mật" trong vấn đề BPTC được,
 
+> **Tham khảo: [Cách đăng ký kiểu dáng công nghiệp](https://havip.com.vn/thu-tuc-dang-ky-nhan-hieu/)**
 
 Biện pháp thi công hiểu nôm na là cách làm , cách thi công một công trình , hạng mục , công việc cụ thể của công trình xây dựng.
 
